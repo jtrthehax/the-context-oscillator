@@ -1,7 +1,7 @@
 
 # The Context Oscillator: Why AI Memory Should Breathe
 
-**Version 1.0**
+**Version 1.0 — Integrated Edition**
 
 ## Abstract
 
@@ -489,11 +489,11 @@ $C_s$ is the governor for:
 ## 3.6 Variable Mappings to Transformer Mechanics
 
 Curvature ($K$) in attention space links precision loss
-($1/R^\ast$) directly to context pressure ($L^\ast$):
+($1/R^*$) directly to context pressure ($L^*$):
 
-$$K = k \cdot \frac{1}{R^\ast} + \sum_i S_i \cdot C_i$$
+$$K = k \cdot \frac{1}{R^*} + \sum_i S_i \cdot C_i$$
 
-High $K$ compresses effective window width $W^\ast$,
+High $K$ compresses effective window width $W^*$,
 accelerating premature context collapse.
 
 | Canonical Variable | Substrate Layer | Transformer Projection | Collapse Signature |
@@ -513,31 +513,31 @@ accelerating premature context collapse.
 The six mechanics of the Context Oscillator, expressed as
 transformer components governed by the $C_s$ equation:
 
-**1. Inhale mechanics** — governed by $A_s^\ast$, $R^\ast$, $W^\ast$
+**1. Inhale mechanics** — governed by $A_s^*$, $R^*$, $W^*$
 
 Admit nodes when relevance score clears threshold. Zoom only
-when $R^\ast$ is sufficient to support precision. Expand only
-when $A_s^\ast$ provides budget. High $K$ blocks admission —
+when $R^*$ is sufficient to support precision. Expand only
+when $A_s^*$ provides budget. High $K$ blocks admission —
 curvature acts as a gate that prevents new signal from entering
 regardless of relevance score.
 
-**2. Exhale mechanics** — governed by $L^\ast$, $\Theta^\ast$
+**2. Exhale mechanics** — governed by $L^*$, $\Theta^*$
 
 Prune resolved content when downstream reference count drops
 to zero. Compress zoomed L0 content back to pointer form.
 Release dead branches before they accumulate load. Exhale is
 not truncation — it is governed release. Each exhale reduces
-$L^\ast$, which raises $C_s$, which widens $W^\ast$ for the next
+$L^*$, which raises $C_s$, which widens $W^*$ for the next
 inhale cycle.
 
-**3. Core hold** — $\Theta^\ast$ integrity
+**3. Core hold** — $\Theta^*$ integrity
 
 Protect cross-channel coherence invariants regardless of exhale
 depth. The CODEC, active contract chain, sequencing rule, and
 current query path are never released. These are the spine —
 the membrane exhales around them, not through them.
 
-**4. Residual volume** — $A_s^\ast$ floor
+**4. Residual volume** — $A_s^*$ floor
 
 The CODEC is the minimum membrane state (~300-800 tokens).
 Every inhale begins from this foundation. Every exhale stops here.
@@ -1005,7 +1005,15 @@ Replacing abstract schema parameters with the canonical
 variables from Central Reference v1.8 (§3.1, §3.8),
 the hallucination coefficient $H$ is defined as:
 
-$$H = f\left(\frac{K}{R^{\ast}}, \frac{L^{\ast}}{A_s^{\ast}}, \frac{1}{\mathcal{U}}, \Lambda\right)$$
+$$
+H = f\left(
+  \frac{K}{R^{*}},
+  \frac{L^{*}}{A_s^{*}},
+  \frac{1}{\mathcal{U}},
+  \Lambda
+\right)
+$$
+
 
 Where:
 
@@ -1014,7 +1022,7 @@ Where:
   ($\delta / D$). High curvature under low precision forces
   early branch commitment.
 
-- **$\frac{L^ast}{A_s^\ast}$ (Load / Amplitude Ratio):**
+- **$\frac{L^*}{A_s^*}$ (Load / Amplitude Ratio):**
   Represents context saturation drag relative to active
   attention budget.
 
@@ -1044,8 +1052,8 @@ This form makes hallucination:
   detectable before the failure event
 - **Measurable** — all four terms have defined measurement
   pathways in URM_CORE
-- **Suppressible** — reducing $L^\ast$, increasing $A_s^\ast$,
-  flattening $K$, or restoring $\Theta^\ast$ each independently
+- **Suppressible** — reducing $L^*$, increasing $A_s^*$,
+  flattening $K$, or restoring $\Theta^*$ each independently
   lowers $H$
 - **Recoverable** — the intervention sequence (Section 7,
   URM_CORE) provides the ordered restoration path
@@ -1449,7 +1457,7 @@ This paper connects concepts found within other papers and its extensions:
 | Paper                                                | Contribution                                                                                                        | DOI / GitHub                                               |
 | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | **Manifold Schema**                                  | Curvature, window width, residual volume, geometric collapse. Is the central repository for all work going forward. | 10.5281/zenodo.21939439 • GitHub: *manifold-schema*        |
-| **LLM State Specification / session-state-pipeline** | Session state, routing fractions, cache behavior, update rate                                                       | 10.5281/zenodo.20820098 • GitHub: *session-state-pipeline* |
+| **LLM State Specification / session-state-pipeline** | Session state, routing fractions, cache behavior, update rate                                                       | 10.5281/zenodo.20820099 • GitHub: *session-state-pipeline* |
 
 Each paper is a compression event.
 Each one found the invariant hiding under the noise.
@@ -1547,11 +1555,21 @@ The author discovered this by breathing.
   Management for Long-Horizon Agents. *arXiv preprint*
   arXiv:2608.21690.
 
+- Robinson, J. (2026). Hallucinations Are Not Random.
+  Zenodo. https://doi.org/10.5281/zenodo.21244811
+
+- Robinson, J. (2026). Language as a Typed System.
+  Zenodo. https://doi.org/10.5281/zenodo.21362260
+
+- Robinson, J. (2026). The Ghost in the Scaffolding.
+  Zenodo.
+
 - Robinson, J. (2026). Unified Regulatory Model.
   Zenodo. https://doi.org/10.5281/zenodo.20417459
 
 - Robinson, J. (2026). Manifold Schema Core framework definitions
   Zenodo. https://doi.org/10.5281/zenodo.21939439
+
 
 ---
 
